@@ -1,0 +1,10 @@
+target/
+*.crossing
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+__pycache__/
+experiments/logs/
+experiments/.compiled/
+experiments/.ui-check/
