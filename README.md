@@ -5,7 +5,7 @@
 Crossing is a JavaFX implementation of the two-player board game Quoridor with a classical search-based computer opponent. Players race to the opposite edge of the board, using walls to delay their opponent while preserving a valid route for every player.
 
 - **Repository:** [Artificial-Intelligence-Project](https://github.com/AdhamZahran158/Artificial-Intelligence-Project)
-- **Demo video (3–5 minutes):** *Add the public or evaluator-accessible video URL before submission.*
+- **Demo video (3–5 minutes):** https://youtu.be/y5Pg3rXLvTI
 - **Project report:** A 6–10 page PDF covering design, implementation, artificial intelligence, experimental evidence and references.
 
 The project sources are being integrated by the five team members. The features, screenshots and experimental results below describe the integrated reference implementation; re-run the tests and experiments after changes to the implementation.
