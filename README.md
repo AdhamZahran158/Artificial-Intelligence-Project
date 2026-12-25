@@ -332,24 +332,4 @@ Suggested dependency-aware integration order: **Adham → Maged → Mohamed → 
 
 Do not add each member's ZIP folder as a package. Main Java files belong in `src/main/java/com/mycompany/ai_project/`; `game.css` belongs in `src/main/resources/com/mycompany/ai_project/`; the test belongs in `src/test/java/com/mycompany/ai_project/`.
 
-## Submission checklist
-
-- [ ] All source files, assets and this README integrated into the GitHub repository.
-- [ ] All members have made meaningful, reviewable contributions.
-- [ ] Game and regression tests run after integration.
-- [ ] Experiment logs and report reviewed; measured results honestly reported.
-- [ ] Team names and student IDs on the project's 6–10 page PDF report.
-- [ ] Public or evaluator-accessible 3–5 minute demo video recorded and linked here and in the report.
-- [ ] Repository link included in the report.
-- [ ] One team member submits one report PDF on the course LMS.
-
-**Deadline:** Thursday, 24 December 2026, 11:59 PM (Cairo time).
-
-## References and originality
-
-- CSE472s Fall 2026 — *Quoridor with Classical AI*, course project specification.
-- Russell, S. J. and Norvig, P. — *Artificial Intelligence: A Modern Approach*, 4th edition (classical search, adversarial search and evaluation).
-- [OpenJFX](https://openjfx.io/) — JavaFX framework.
-
-The reference implementation and initial documentation were prepared with ChatGPT assistance. Team members must understand, review, validate and accurately disclose this assistance according to the course's originality requirements. The responsibility table identifies assigned work areas; it must not be used to misrepresent authorship of unchanged supplied material.
 
